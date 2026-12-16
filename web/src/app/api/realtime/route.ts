@@ -1,3 +1,4 @@
+// Realtime transport is SSE-based because Next.js route handlers cannot host raw WebSockets.
 import { NextRequest } from "next/server";
 import { addSSEClient, removeSSEClient } from "@/lib/store";
 
