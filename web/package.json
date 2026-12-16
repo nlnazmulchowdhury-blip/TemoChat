@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
+    "build:cf": "npx opennextjs-cloudflare build",
+    "deploy:cf": "npx opennextjs-cloudflare deploy",
     "start": "next start",
     "lint": "eslint",
     "test": "node scripts/test-products.mjs"
